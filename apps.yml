@@ -6660,13 +6660,14 @@ apps:
     - /coderabbit
 - application:
     authorized_groups:
-    - mozilliansorg_otari-access
+    - team_moco
+    - team_mofo
     authorized_users: []
     client_id: wGIdfJRHnxg05NqX5UrRe5DuZ2Gbfr01
-    display: false
-    logo: auth0.png
+    display: true
+    logo: otari.png
     name: Otari
     op: auth0
-    url: https://idp.iam.mozilla.com/samlp/wGIdfJRHnxg05NqX5UrRe5DuZ2Gbfr01?connection=Mozilla-LDAP
+    url: https://otari.ai/dashboard
     vanity_url:
     - /otari
