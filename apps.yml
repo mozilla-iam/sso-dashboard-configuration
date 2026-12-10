@@ -1663,13 +1663,14 @@ apps:
     authorized_groups:
     - team_moco
     - team_mofo
+    - team_mzla
     authorized_users: []
     client_id: n0L5J2H8fk5T4G7Ma4Ke75Hc6Be5hsRV
     display: false
     logo: auth0.png
-    name: kinto-writer.stage.mozaws.net
+    name: remote-settings.allizom.org
     op: auth0
-    url: https://kinto-writer.stage.mozaws.net/v1/admin/
+    url: https://remote-settings.allizom.org/v1/admin/
 - application:
     authorized_groups:
     - team_moco
@@ -1902,13 +1903,14 @@ apps:
     authorized_groups:
     - team_moco
     - team_mofo
+    - team_mzla
     authorized_users: []
     client_id: teqIfOHtaidNWTa79bt7VJwf2Trr3ALQ
     display: false
     logo: auth0.png
-    name: settings-writer.prod.mozaws.net
+    name: remote-settings.mozilla.org
     op: auth0
-    url: https://settings-writer.prod.mozaws.net/v1/admin/
+    url: https://remote-settings.mozilla.org/v1/admin/
 - application:
     authorized_groups:
     - team_moco
@@ -2588,6 +2590,7 @@ apps:
     authorized_groups:
     - team_moco
     - team_mofo
+    - team_mzla
     authorized_users: []
     client_id: 7M49iYODCiCGdldu4awmF2Pr6pHsRZDe
     display: false
