@@ -1663,6 +1663,7 @@ apps:
     authorized_groups:
     - team_moco
     - team_mofo
+    - team_mzla
     authorized_users: []
     client_id: n0L5J2H8fk5T4G7Ma4Ke75Hc6Be5hsRV
     display: false
@@ -1902,6 +1903,7 @@ apps:
     authorized_groups:
     - team_moco
     - team_mofo
+    - team_mzla
     authorized_users: []
     client_id: teqIfOHtaidNWTa79bt7VJwf2Trr3ALQ
     display: false
@@ -2588,6 +2590,7 @@ apps:
     authorized_groups:
     - team_moco
     - team_mofo
+    - team_mzla
     authorized_users: []
     client_id: 7M49iYODCiCGdldu4awmF2Pr6pHsRZDe
     display: false
