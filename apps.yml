@@ -428,6 +428,7 @@ apps:
     - travelling_accounts_jira
     authorized_users:
     - workato-automation@mozilla.com
+    - wpt-automations@mozilla.com
     client_id: TKqD0MP8sDeJAc9QC4f5yp2r9qbx5fcZ
     display: true
     logo: jira.png
@@ -451,6 +452,7 @@ apps:
     authorized_users:
     - moc-sso-monitoring@mozilla.com
     - workato-automation@mozilla.com
+    - wpt-automations@mozilla.com
     client_id: TKqD0MP8sDeJAc9QC4f5yp2r9qbx5fcZ
     display: true
     logo: confluence.png
@@ -3479,6 +3481,7 @@ apps:
     - team_office_support
     authorized_users:
     - workato-automation@mozilla.com
+    - wpt-automations@mozilla.com
     client_id: htnpYVQ6jsBnxstKeETNerYgVUjvE7SB
     display: true
     logo: slack.png
