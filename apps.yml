@@ -6689,3 +6689,13 @@ apps:
     url: https://idp.iam.mozilla.com/samlp/M3jp0paSVrVotX1lAeC1ec2rKH374fSQ?RelayState=https%3A%2F%2Finternetresearch.pdx1.qualtrics.com%3FssoConfigId%3DSC_cH2Q5207SJVp8H4
     vanity_url:
     - /qualtrics
+- application:
+    authorized_groups:
+    - mozilliansorg_ff-enterprise-admin-console-dev
+    authorized_users: []
+    client_id: oCarIr6wMIYnn4TudTh94sk3aHLGhtD2
+    display: true
+    logo: pangolin.png
+    name: Pangolin
+    op: auth0
+    url: https://pangolin.moz-enterprise.dev/auth/login
