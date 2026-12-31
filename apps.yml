@@ -6684,11 +6684,11 @@ apps:
     client_id: M3jp0paSVrVotX1lAeC1ec2rKH374fSQ
     display: true
     logo: qualtrics.png
-    name: Qualtrics
+    name: Qualtrics (InternetResearch)
     op: auth0
     url: https://idp.iam.mozilla.com/samlp/M3jp0paSVrVotX1lAeC1ec2rKH374fSQ?RelayState=https%3A%2F%2Finternetresearch.pdx1.qualtrics.com%3FssoConfigId%3DSC_cH2Q5207SJVp8H4
     vanity_url:
-    - /qualtrics
+    - /qualtrics-internetresearch
 - application:
     authorized_groups:
     - mozilliansorg_ff-enterprise-admin-console-dev
@@ -6711,3 +6711,15 @@ apps:
     url: https://app.supernova.io/
     vanity_url:
     - /supernova
+- application:
+    authorized_groups:
+    - mozilliansorg_qualtrics-mozilla-access
+    authorized_users: []
+    client_id: urqzBUTjPxzBHOPiQiThgC73LVIZy5SI
+    display: true
+    logo: qualtrics.png
+    name: Qualtrics (Mozilla)
+    op: auth0
+    url: https://idp.iam.mozilla.com/samlp/urqzBUTjPxzBHOPiQiThgC73LVIZy5SI?RelayState=https%3A%2F%2Fmozilla.pdx1.qualtrics.com%3FssoConfigId%3DSC_4OyAlUfNMOHhYuq
+    vanity_url:
+    - /qualtrics-mozilla
