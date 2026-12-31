@@ -6699,3 +6699,15 @@ apps:
     name: Pangolin
     op: auth0
     url: https://pangolin.moz-enterprise.dev/auth/login
+- application:
+    authorized_groups:
+    - team_moco
+    authorized_users: []
+    client_id: iTjxhhmOqZNoWJiu95C3XZ2czzr7WBx4
+    display: false
+    logo: supernova.png
+    name: Supernova
+    op: auth0
+    url: https://app.supernova.io/
+    vanity_url:
+    - /supernova
